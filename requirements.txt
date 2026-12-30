@@ -1,0 +1,17 @@
+fastapi==0.128.8
+uvicorn==0.39.0
+pydantic==2.14.4
+SQLAlchemy==2.0.44
+psycopg[binary]==3.3.11
+# keep this within one minor version of the qdrant image in docker-compose.yml,
+# the client warns (or worse) when the two drift apart
+qdrant-client==1.21.0
+rank-bm25==0.2.2
+networkx==3.4.2
+requests==2.34.2
+pytest==9.2.0
+httpx==0.29.0
+# unpinned: wheels depend heavily on your OS and Python version
+sentence-transformers
+numpy
+python-dotenv
