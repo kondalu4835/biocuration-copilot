@@ -1,0 +1,14 @@
+{"id": "q01", "question": "Which trials study semaglutide in type 2 diabetes?", "expected_refs": ["NCT06065540", "NCT05035082"], "should_refuse": false, "notes": "trials. verified"}
+{"id": "q02", "question": "What is the primary outcome of the osimertinib lung cancer studies?", "expected_refs": ["NCT07640789", "NCT05256290"], "should_refuse": false, "notes": "trials. verified"}
+{"id": "q03", "question": "Are children eligible for hydroxyurea studies in sickle cell disease?", "expected_refs": ["NCT00004404", "NCT05658640", "NCT03494569"], "should_refuse": false, "notes": "trials. verified"}
+{"id": "q04", "question": "Which heart failure trials use sacubitril/valsartan?", "expected_refs": [], "should_refuse": false, "notes": "sacubitril only in pubmed, not in trials - needs replacement or refuse"}
+{"id": "q05", "question": "What do recent abstracts report about metformin and cancer risk?", "expected_refs": ["PMID42559769", "PMID43219954", "PMID43219923", "PMID42503322"], "should_refuse": false, "notes": "pubmed. verified"}
+{"id": "q06", "question": "What biomarkers are discussed for early Alzheimer disease diagnosis?", "expected_refs": [], "should_refuse": false, "notes": "needs verification"}
+{"id": "q07", "question": "What is reported about SGLT2 inhibitors and cardiovascular outcomes?", "expected_refs": ["PMID42962953", "PMID43243616", "PMID43210383", "PMID43170591"], "should_refuse": false, "notes": "pubmed. verified"}
+{"id": "q08", "question": "Which trials are linked to drugs used for cystic fibrosis?", "expected_refs": ["NCT00004441", "NCT03554486"], "should_refuse": false, "notes": "trials. verified"}
+{"id": "q09", "question": "Which conditions and trials are related to empagliflozin?", "expected_refs": ["NCT07347080", "NCT07756294"], "should_refuse": false, "notes": "trials. verified"}
+{"id": "q10", "question": "What is the best recipe for sourdough bread?", "expected_refs": [], "should_refuse": true, "notes": "out of corpus on purpose"}
+{"id": "q11", "question": "What is the boiling point of tungsten?", "expected_refs": [], "should_refuse": true, "notes": "off-corpus, should refuse"}
+{"id": "q12", "question": "Who won the 2018 FIFA World Cup?", "expected_refs": [], "should_refuse": true, "notes": "off-corpus, should refuse"}
+{"id": "q13", "question": "What are the side effects of a drug called Zorblaxin?", "expected_refs": [], "should_refuse": true, "notes": "fake drug, should refuse"}
+{"id": "q14", "question": "Summarise the trial NCT00000000.", "expected_refs": [], "should_refuse": true, "notes": "non-existent trial, should refuse"}
